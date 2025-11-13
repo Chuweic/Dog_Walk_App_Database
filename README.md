@@ -61,13 +61,6 @@ Pawlog is an app designed to enhance the lives of dog owners and their furry com
     - `plan_id` (Foreign Key referencing WalkPlans)
     - `user_id` (Foreign Key referencing Users)
 
-## Deliverables
-
-1. **groupXX_backup.sql**
-    - A backup of the database containing the database DDL and any insert statements necessary to fully restore the database.
-
-2. **groupXX_queries.sql**
-    - SQL queries that demonstrate the functionality of the database. The queries are reasonably complex and interesting, requiring subqueries and/or joins.
 
 ## Conclusion
 
